@@ -1,0 +1,168 @@
+{
+  "generated_at": "2026-08-08T08:32:48.602132+00:00",
+  "executive_summary": "==============================================================\n  MRS. HIGGINS \u2014 EXECUTIVE VERDICT\n  2026-08-08T08:32:48.602132+00:00\n==============================================================\n\n[ MONEY ]\n  BROKEN DELIVERY: 79 routes logged, 0 settled, 79 untracked. Invoices are generated but never confirmed received. Voltage/LNbits connection or actual platform posting is broken.\n  Ledger generated: 2026-06-07T05:43:27.783602Z\n\n[ PIPELINE ]\n  Last run status: success\n  Real routes: 59  |  Fake routes: 20\n\n  !! FAKE PLATFORMS: 20 routes went to non-market destinations: ['Agent Logs', 'Askhole', 'Boardroom', 'CI/CD', 'CRM', 'Development Pipelines', 'ERP Integrations', 'Email', 'Enterprise Dashboard', 'Field Recon', 'Financial Dashboards', 'GitHub', 'Hotseat', 'Local Dev Environments', 'Operational Dashboards', 'Scouts']. These are internal tools or invented names \u2014 not places anyone buys from.\n\n  Fake route sample:\n    ?  \u2192  CRM\n    ?  \u2192  Field Recon\n    ?  \u2192  Financial Dashboards\n    ?  \u2192  Development Pipelines\n    ?  \u2192  CI/CD\n    ... and 15 more.\n\n[ CATALOG ]\n  36 packages  \u2192  SHIP 28  /  DEFER 1  /  KILL 7\n\n  SHIP (ready to route):\n    +  Adversarial Shield Agent\n    +  Android Dev Environment Setup\n    +  AskHole\n    +  AskHole AI Assistant\n    +  Local Business Health Scout\n    +  Capitulation Prediction Engine\n    +  Code City Apocalypse Scanner\n    +  Code City Blue Beta Access\n    +  CodeSleuth\n    +  Compliance Auditor Agent\n    +  Context Defragmentation Engine\n    +  DocGenius\n    +  Equinex Forge\n    +  HotSeat\n    +  Lightning Payment Integration\n    +  Local AI Chatbot Setup\n    +  Maigret Intelligence\n    +  Molt Automation Engine\n    +  Operational Fidelity Monitor\n    +  Pipeline Observability Bridge\n    +  Predictive Market Scout\n    +  Privacy Guardian Agent\n    +  ReconDog Security\n    +  Swarm Token Economist\n    +  Syntax AI CLI\n    +  TruthSleuth Static Analysis Auditor\n    +  Vertical AI\n    +  Voice Synthesis Agent\n\n  DEFER (needs work first):\n    ~  ModMind Developer Profiler\n       Has real platforms ['LinkedIn', 'Nostr'] but also fake ones ['GitHub']. Clean the fake platforms, then ship.\n\n  KILL (remove from active catalog):\n    x  Asset Recovery Optimizer\n       All target platforms are fake/internal: ['CRM', 'Field Recon', 'Financial Dashboards']\n    x  Model Guard: LLM Quality Control\n       All target platforms are fake/internal: ['Development Pipelines', 'CI/CD', 'Local Dev Environments']\n    x  SaaS Outreach Engine\n       All target platforms are fake/internal: ['Email', 'CRM']\n    x  Distress Intel Engine\n       All target platforms are fake/internal: ['Boardroom', 'Hotseat', 'Scouts']\n    x  Supply Chain Ingestion Pipeline\n       All target platforms are fake/internal: ['Boardroom', 'Hotseat', 'Askhole', 'Scouts']\n    x  Predictive Margin Guardian\n       All target platforms are fake/internal: ['ERP Integrations', 'Operational Dashboards']\n    x  Regulatory Compliance Guardian\n       All target platforms are fake/internal: ['Enterprise Dashboard', 'Agent Logs']\n\n[ WHAT TO FIX FIRST ]\n  --------------------------------------------------------------\n  1. Clean 20 fake platform entries from saas_packages/.\n     They route to nowhere. They are not platforms.\n  2. Verify invoice delivery before running the pipeline again.\n     79 routes. 0 settled. The machine is not broken \u2014 it just has no mouth.\n\n  --------------------------------------------------------------\n  \"Fix the delivery before you count the money.\"\n  Verdict written to: /storage/emulated/0/RootBase/mrs_higgins_saas/mrs_higgins_verdict.json\n==============================================================",
+  "ledger": {
+    "earned": 0,
+    "settled_count": 0,
+    "pending_count": 0,
+    "untracked_count": 79,
+    "total_routed": 79,
+    "last_generated": "2026-06-07T05:43:27.783602Z",
+    "diagnosis": "BROKEN DELIVERY: 79 routes logged, 0 settled, 79 untracked. Invoices are generated but never confirmed received. Voltage/LNbits connection or actual platform posting is broken."
+  },
+  "pipeline": {
+    "last_run_status": "success",
+    "scout_alive": true,
+    "fake_route_count": 20,
+    "real_route_count": 59,
+    "fake_routes": [
+      {
+        "package": "?",
+        "platform": "CRM"
+      },
+      {
+        "package": "?",
+        "platform": "Field Recon"
+      },
+      {
+        "package": "?",
+        "platform": "Financial Dashboards"
+      },
+      {
+        "package": "?",
+        "platform": "Development Pipelines"
+      },
+      {
+        "package": "?",
+        "platform": "CI/CD"
+      },
+      {
+        "package": "?",
+        "platform": "Local Dev Environments"
+      },
+      {
+        "package": "?",
+        "platform": "Email"
+      },
+      {
+        "package": "?",
+        "platform": "CRM"
+      },
+      {
+        "package": "?",
+        "platform": "Boardroom"
+      },
+      {
+        "package": "?",
+        "platform": "Hotseat"
+      }
+    ],
+    "fake_platforms_seen": [
+      "Agent Logs",
+      "Askhole",
+      "Boardroom",
+      "CI/CD",
+      "CRM",
+      "Development Pipelines",
+      "ERP Integrations",
+      "Email",
+      "Enterprise Dashboard",
+      "Field Recon",
+      "Financial Dashboards",
+      "GitHub",
+      "Hotseat",
+      "Local Dev Environments",
+      "Operational Dashboards",
+      "Scouts"
+    ],
+    "blockers": [
+      "FAKE PLATFORMS: 20 routes went to non-market destinations: ['Agent Logs', 'Askhole', 'Boardroom', 'CI/CD', 'CRM', 'Development Pipelines', 'ERP Integrations', 'Email', 'Enterprise Dashboard', 'Field Recon', 'Financial Dashboards', 'GitHub', 'Hotseat', 'Local Dev Environments', 'Operational Dashboards', 'Scouts']. These are internal tools or invented names \u2014 not places anyone buys from."
+    ]
+  },
+  "catalog": {
+    "total": 36,
+    "ship_count": 28,
+    "defer_count": 1,
+    "kill_count": 7,
+    "ship": [
+      "Adversarial Shield Agent",
+      "Android Dev Environment Setup",
+      "AskHole",
+      "AskHole AI Assistant",
+      "Local Business Health Scout",
+      "Capitulation Prediction Engine",
+      "Code City Apocalypse Scanner",
+      "Code City Blue Beta Access",
+      "CodeSleuth",
+      "Compliance Auditor Agent",
+      "Context Defragmentation Engine",
+      "DocGenius",
+      "Equinex Forge",
+      "HotSeat",
+      "Lightning Payment Integration",
+      "Local AI Chatbot Setup",
+      "Maigret Intelligence",
+      "Molt Automation Engine",
+      "Operational Fidelity Monitor",
+      "Pipeline Observability Bridge",
+      "Predictive Market Scout",
+      "Privacy Guardian Agent",
+      "ReconDog Security",
+      "Swarm Token Economist",
+      "Syntax AI CLI",
+      "TruthSleuth Static Analysis Auditor",
+      "Vertical AI",
+      "Voice Synthesis Agent"
+    ],
+    "defer": [
+      "ModMind Developer Profiler"
+    ],
+    "kill": [
+      "Asset Recovery Optimizer",
+      "Model Guard: LLM Quality Control",
+      "SaaS Outreach Engine",
+      "Distress Intel Engine",
+      "Supply Chain Ingestion Pipeline",
+      "Predictive Margin Guardian",
+      "Regulatory Compliance Guardian"
+    ],
+    "reason_map": {
+      "Adversarial Shield Agent": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Android Dev Environment Setup": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "AskHole": "Ready. Platforms: ['Fiverr', 'Nostr']",
+      "AskHole AI Assistant": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Asset Recovery Optimizer": "All target platforms are fake/internal: ['CRM', 'Field Recon', 'Financial Dashboards']",
+      "Local Business Health Scout": "Ready. Platforms: ['Nostr', 'Fiverr']",
+      "Capitulation Prediction Engine": "Ready. Platforms: ['Nostr']",
+      "Code City Apocalypse Scanner": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Code City Blue Beta Access": "Ready. Platforms: []",
+      "CodeSleuth": "Ready. Platforms: ['GitHub Marketplace', 'Direct SaaS', 'API Service']",
+      "Compliance Auditor Agent": "Ready. Platforms: ['Nostr', 'Upwork']",
+      "Context Defragmentation Engine": "Ready. Platforms: ['Upwork', 'Nostr']",
+      "DocGenius": "Ready. Platforms: ['GitHub Marketplace', 'Direct SaaS', 'VS Code Extension']",
+      "Equinex Forge": "Ready. Platforms: ['Upwork']",
+      "HotSeat": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Lightning Payment Integration": "Ready. Platforms: ['Fiverr', 'Upwork', 'Nostr']",
+      "Local AI Chatbot Setup": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Maigret Intelligence": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Model Guard: LLM Quality Control": "All target platforms are fake/internal: ['Development Pipelines', 'CI/CD', 'Local Dev Environments']",
+      "Molt Automation Engine": "Ready. Platforms: ['Nostr', 'Upwork']",
+      "Operational Fidelity Monitor": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "SaaS Outreach Engine": "All target platforms are fake/internal: ['Email', 'CRM']",
+      "Distress Intel Engine": "All target platforms are fake/internal: ['Boardroom', 'Hotseat', 'Scouts']",
+      "Supply Chain Ingestion Pipeline": "All target platforms are fake/internal: ['Boardroom', 'Hotseat', 'Askhole', 'Scouts']",
+      "Pipeline Observability Bridge": "Ready. Platforms: ['Nostr', 'Upwork']",
+      "Predictive Margin Guardian": "All target platforms are fake/internal: ['ERP Integrations', 'Operational Dashboards']",
+      "Predictive Market Scout": "Ready. Platforms: ['Nostr', 'Upwork']",
+      "Privacy Guardian Agent": "Ready. Platforms: ['Fiverr', 'Nostr']",
+      "ReconDog Security": "Ready. Platforms: ['Fiverr', 'Upwork']",
+      "Regulatory Compliance Guardian": "All target platforms are fake/internal: ['Enterprise Dashboard', 'Agent Logs']",
+      "ModMind Developer Profiler": "Has real platforms ['LinkedIn', 'Nostr'] but also fake ones ['GitHub']. Clean the fake platforms, then ship.",
+      "Swarm Token Economist": "Ready. Platforms: ['Nostr', 'Upwork']",
+      "Syntax AI CLI": "Ready. Platforms: ['Nostr', 'Upwork']",
+      "TruthSleuth Static Analysis Auditor": "Ready. Platforms: ['Nostr', 'Fiverr']",
+      "Vertical AI": "Ready. Platforms: ['Upwork', 'Nostr']",
+      "Voice Synthesis Agent": "Ready. Platforms: ['Fiverr', 'Nostr']"
+    }
+  }
+}
