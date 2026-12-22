@@ -2,7 +2,7 @@
 ### moto-2024-sd-r26
 **Author:** BleakNarratives  
 **Stack:** Python · Lightning Network · Voltage Payments · Ollama · Termux/aarch64  
-**Path:** `/storage/ED7B-AD5A/root_2026/moto-2024-sd-r26/`
+**Path:** `/sdcard/root_2026/moto-2024-sd-r26/`
 
 ---
 
@@ -148,9 +148,9 @@ echo "Apply winning diffs from arena run, test, commit" | \
   crown molt --repo BleakNarratives/zeroclaw --stdin
 ```
 
-Crown binary: build from `/storage/ED7B-AD5A/root_2026/crown-jules/`
+Crown binary: build from `/sdcard/root_2026/crown-jules/`
 ```bash
-cd /storage/ED7B-AD5A/root_2026/crown-jules
+cd /sdcard/root_2026/crown-jules
 RUSTFLAGS="-C linker=ld.lld" cargo build --release
 cp target/release/crown ~/.local/bin/
 crown auth YOUR_JULES_API_KEY
